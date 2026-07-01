@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechVerses — AI Chatbots for Modern Business</title>
+<meta name="description" content="TechVerses helps businesses build, deploy and scale AI chatbots across WhatsApp, web and messaging channels — no code required.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.75em%22 font-size=%2290%22>💬</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-orbs" aria-hidden="true">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+</div>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a href="#top" class="logo">Tech<span>Verses</span></a>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#explore">How it works</a></li>
+      <li><a href="#stats">Results</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-ghost nav-cta">Start free trial</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main>
+  <section id="top" class="hero">
+    <div class="container hero-row">
+    <div class="hero-inner">
+      <p class="eyebrow reveal">AI-powered conversations</p>
+      <h1 class="hero-title">
+        <span class="line reveal">Chatbots that</span>
+        <span class="line reveal gradient-text">close the deal</span>
+      </h1>
+      <p class="hero-sub reveal">
+        TechVerses helps you build, deploy and scale AI chatbots across WhatsApp,
+        web and messaging channels — no code required.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn btn-primary">Start Free Trial</a>
+        <a href="#features" class="btn btn-outline">See it in action</a>
+      </div>
+      <div class="hero-scroll reveal">
+        <span></span>
+        Scroll
+      </div>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="chat-widget">
+        <div class="chat-header">
+          <span class="chat-avatar">TV</span>
+          <div class="chat-header-text">
+            <strong>Verses Assistant</strong>
+            <span class="chat-status"><i></i>Online now</span>
+          </div>
+        </div>
+        <div class="chat-body" id="chatBody"></div>
+        <div class="chat-input">
+          <span>Type a message…</span>
+          <span class="chat-send">
+            <svg viewBox="0 0 24 24"><path d="M3 12l18-9-9 18-2-7-7-2z"/></svg>
+          </span>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="section-title reveal">Why teams choose TechVerses</h2>
+      <p class="section-sub reveal">Everything you need to launch a chatbot that actually helps customers.</p>
+      <div class="card-grid">
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5z"/></svg>
+          </div>
+          <h3>Natural Language Understanding</h3>
+          <p>Understands intent, not just keywords, so conversations feel human across every language.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>
+          </div>
+          <h3>Omnichannel Deployment</h3>
+          <p>Launch on WhatsApp, web, Messenger and Instagram from a single dashboard.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 8h8v8H8z" fill="none" stroke-width="2"/></svg>
+          </div>
+          <h3>Live Agent Handoff</h3>
+          <p>Escalate seamlessly to a human agent, with full context, whenever it matters most.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+          </div>
+          <h3>Real-Time Analytics</h3>
+          <p>Track conversations, conversions and CSAT in one place — no spreadsheets required.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="explore" class="explore">
+    <div class="container explore-inner">
+      <div class="explore-text reveal">
+        <h2 class="section-title">Built to work the way you do</h2>
+        <p>
+          Drag, drop, and launch — TechVerses turns bot-building into something your
+          whole team can do, backed by an AI engine that keeps getting smarter.
+        </p>
+        <ul class="checklist">
+          <li>No-code visual bot builder</li>
+          <li>Plug-and-play CRM &amp; Shopify integrations</li>
+          <li>Enterprise-grade security &amp; data privacy</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">See it live</a>
+      </div>
+      <div class="explore-visual reveal" aria-hidden="true">
+        <div class="orbit-frame">
+          <div class="orbit-core"></div>
+          <div class="orbit-path orbit-path-1"><span class="orbit-dot"></span></div>
+          <div class="orbit-path orbit-path-2"><span class="orbit-dot"></span></div>
+          <div class="orbit-path orbit-path-3"><span class="orbit-dot"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats" class="stats">
+    <div class="container stats-grid">
+      <div class="stat reveal">
+        <span class="stat-num" data-target="24">0</span><span class="stat-suffix">M+</span>
+        <p>Conversations automated</p>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="850">0</span><span class="stat-suffix">+</span>
+        <p>Businesses onboarded</p>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="10">0</span><span class="stat-suffix">x</span>
+        <p>Faster response time</p>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="97">0</span><span class="stat-suffix">%</span>
+        <p>Customer satisfaction</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="cta">
+    <div class="container cta-inner reveal">
+      <h2>Ready to build your chatbot?</h2>
+      <p>Get started free — no credit card required.</p>
+      <form class="cta-form" id="ctaForm">
+        <input type="email" placeholder="you@email.com" required aria-label="Work email">
+        <button type="submit" class="btn btn-primary">Start Free Trial</button>
+      </form>
+      <p class="cta-note" id="ctaNote">Free 14-day trial. Cancel anytime.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#top" class="logo">Tech<span>Verses</span></a>
+    <p>&copy; <span id="year"></span> TechVerses. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="mailto:hello@techverses.in">hello@techverses.in</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
